@@ -1,2 +1,2 @@
-# fdmnbfkjdghy
+# How to use github
 drffmnkjh
